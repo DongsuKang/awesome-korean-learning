@@ -66,6 +66,8 @@ This list curates the **best free resources** for learning Korean — from absol
 
 - [Naver Webtoon](https://comic.naver.com) — Korean webtoons (casual reading practice).
 - [Namu Wiki](https://namu.wiki) — Korean Wikipedia alternative (casual writing style).
+- [Library of Alexandria (Korean)](https://libraryofalexandria.com/ko) — Classic books in Korean to read and listen to, with a free preview of every book and a free trial.
+
 
 ## Community
 
