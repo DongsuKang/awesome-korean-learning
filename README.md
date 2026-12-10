@@ -68,7 +68,6 @@ This list curates the **best free resources** for learning Korean — from absol
 - [Namu Wiki](https://namu.wiki) — Korean Wikipedia alternative (casual writing style).
 - [Library of Alexandria (Korean)](https://libraryofalexandria.com/ko) — Classic books in Korean to read and listen to, with a free preview of every book and a free trial.
 
-
 ## Community
 
 - [r/Korean](https://www.reddit.com/r/Korean/) — ~230K members.
