@@ -56,6 +56,7 @@ This list curates the **best free resources** for learning Korean — from absol
 - [National Institute of Korean Language](https://krdict.korean.go.kr) — Official Korean dictionary.
 - [Papago](https://papago.naver.com) — Korean-optimized translation (better than Google for Korean).
 - [Forvo](https://forvo.com/languages/ko/) — Native speaker pronunciation database.
+- [Better Korean Dictionary](https://openmeasurestudio.com/bkd/) — Offline Korean-English dictionary with clickable Hanja word families, verb conjugations, and contextual usage notes (iOS and Android).
 
 ## Flashcards
 
