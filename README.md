@@ -72,6 +72,7 @@ This list curates the **best free resources** for learning Korean — from absol
 - [r/Korean](https://www.reddit.com/r/Korean/) — ~230K members.
 - [r/learningkorean](https://www.reddit.com/r/learningkorean/) — Beginner-friendly.
 - [HelloTalk](https://www.hellotalk.com) — Language exchange with native speakers.
+- [KoLuv Hanok Village & Jumak](https://koluv.kr) — Walk a 2D Korean hanok village in your browser and join free voice chat tables (the "Jumak") with other Korean learners. No sign-up needed, just pick a nickname. Paid 1:1 lessons with Korean tutors are also available.
 
 ## Related Guides
 
